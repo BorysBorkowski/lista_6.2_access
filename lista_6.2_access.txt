@@ -1,0 +1,11 @@
+zad. 1
+
+delete * from gracze where id_gracza = 1; 
+
+zad.2
+
+delete * from gry where nazwa <> "Catan"; 
+
+zad.3
+
+delete * from oceny;
